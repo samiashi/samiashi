@@ -68,15 +68,15 @@ Public pull requests I've opened or merged. Updated automatically.
 Public issues I've opened. Updated automatically.
 
 <!--OPEN_SOURCE_ISSUES:start-->
-**Open (4)**
+**Open (3)**
 
-- 💪 [issue #105909: [BUG] Desktop 4.29.0: ccd_pr set_monitor refuses Auto-fix for PRs the session opened with gh pr create, even in its own app-made worktree](https://github.com/anthropics/claude-code/issues/105909) in [anthropics/claude-code](https://github.com/anthropics/claude-code) <sub>· Oct 29, 2026 · 2:27 PM Dubai</sub><br>
 - 💪 [issue #319: Pymakr triggers runaway rg searches (100% CPU) on large Python workspace](https://github.com/pycom/pymakr-vsc/issues/319) in [pycom/pymakr-vsc](https://github.com/pycom/pymakr-vsc) <sub>· Feb 5, 2026 · 11:57 AM Dubai</sub><br>
 - 💪 [issue #219: BUG: Bubble chart data labels not rendering in SVG export with download_chart()](https://github.com/highcharts-for-python/highcharts-core/issues/219) in [highcharts-for-python/highcharts-core](https://github.com/highcharts-for-python/highcharts-core) <sub>· Jun 18, 2025 · 5:24 PM Dubai</sub><br>
 - 💪 [issue #53: Unable to extract currency from excel formatted cells](https://github.com/microsoft/markitdown/issues/53) in [microsoft/markitdown](https://github.com/microsoft/markitdown) <sub>· Dec 16, 2024 · 12:08 PM Dubai</sub><br>
 
-**Completed (16)**
+**Completed (17)**
 
+- ✅ [issue #105909: [BUG] Desktop 4.29.0: ccd_pr set_monitor refuses Auto-fix for PRs the session opened with gh pr create, even in its own app-made worktree](https://github.com/anthropics/claude-code/issues/105909) in [anthropics/claude-code](https://github.com/anthropics/claude-code) <sub>· Nov 29, 2026 · 10:22 PM Dubai</sub><br>
 - ✅ [issue #24858: Vue tracing mixin schedules a 2-second timer per component, even with `trackComponents: false`](https://github.com/getsentry/sentry-javascript/issues/24858) in [getsentry/sentry-javascript](https://github.com/getsentry/sentry-javascript) <sub>· Sep 30, 2026 · 2:09 PM Dubai</sub><br>
 - ✅ [issue #34957: Nuxt 4.4.4 dev server fails for ssr:false app: Vite Node IPC socket path not configured](https://github.com/nuxt/nuxt/issues/34957) in [nuxt/nuxt](https://github.com/nuxt/nuxt) <sub>· Jun 14, 2026 · 5:56 AM Dubai</sub><br>
 - ✅ [issue #524: warn: duplicate "useAppConfig" surfaced in Nuxt 4.4.2 / Nitro after unimport 6.1.0](https://github.com/unjs/unimport/issues/524) in [unjs/unimport](https://github.com/unjs/unimport) <sub>· Apr 22, 2026 · 5:53 AM Dubai</sub><br>
@@ -86,11 +86,11 @@ Public issues I've opened. Updated automatically.
 - ✅ [issue #5739: vue-tsc doesn't detect undefined auto-imported components](https://github.com/vuejs/language-tools/issues/5739) in [vuejs/language-tools](https://github.com/vuejs/language-tools) <sub>· Nov 7, 2025 · 1:44 PM Dubai</sub><br>
 - ✅ [issue #152: Setting width/height degrades the quality of the PDF on 1080p screens](https://github.com/TaTo30/vue-pdf/issues/152) in [TaTo30/vue-pdf](https://github.com/TaTo30/vue-pdf) <sub>· Jun 29, 2025 · 9:49 AM Dubai</sub><br>
 - ✅ [issue #3931: sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute](https://github.com/pymupdf/PyMuPDF/issues/3931) in [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) <sub>· Oct 9, 2024 · 9:07 PM Dubai</sub><br>
-- ✅ [issue #142: Fails to load PDF when `pdfjs-dist` version `4.6.82` is installed](https://github.com/TaTo30/vue-pdf/issues/142) in [TaTo30/vue-pdf](https://github.com/TaTo30/vue-pdf) <sub>· Sep 5, 2024 · 6:59 AM Dubai</sub><br>
 
 <details>
-<summary>Show 6 more completed issues</summary>
+<summary>Show 7 more completed issues</summary>
 
+- ✅ [issue #142: Fails to load PDF when `pdfjs-dist` version `4.6.82` is installed](https://github.com/TaTo30/vue-pdf/issues/142) in [TaTo30/vue-pdf](https://github.com/TaTo30/vue-pdf) <sub>· Sep 5, 2024 · 6:59 AM Dubai</sub><br>
 - ✅ [issue #18018: Different window.open in an async call behaviour between Webpack 4 & Webpack 5](https://github.com/webpack/webpack/issues/18018) in [webpack/webpack](https://github.com/webpack/webpack) <sub>· Feb 14, 2024 · 8:07 PM Dubai</sub><br>
 - ✅ [issue #1024: [BUG] TypeError: Object(...).getElementsByTagName is not a function](https://github.com/ReactTooltip/react-tooltip/issues/1024) in [ReactTooltip/react-tooltip](https://github.com/ReactTooltip/react-tooltip) <sub>· Jul 3, 2023 · 6:23 PM Dubai</sub><br>
 - ✅ [issue #5158: Convert stdlib dataclass to a pydantic BaseModel](https://github.com/pydantic/pydantic/issues/5158) in [pydantic/pydantic](https://github.com/pydantic/pydantic) <sub>· Mar 9, 2023 · 11:26 AM Dubai</sub><br>
@@ -106,10 +106,11 @@ Public issues I've opened. Updated automatically.
 Public activity from the past three months, excluding pull requests and issues (both listed above), updated automatically.
 
 <!--RECENT_ACTIVITY:start-->
+- ⭐ Starred [shadcn-ui/ui](https://github.com/shadcn-ui/ui) <sub>· Nov 29, 2026 · 11:28 AM Dubai</sub><br>
 - ⬆️ Pushed 1 commit to [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 24, 2026 · 2:05 PM Dubai</sub><br>
-- ⭐ Starred [trycompai/crm](https://github.com/trycompai/crm) <sub>· Nov 24, 2026 · 9:22 AM Dubai</sub><br>
-- 🔎 Approved [PR #6: build(deps-dev): bump @anthropic-ai/claude-code from 2.1.318 to 2.1.323 in the claude-code group](https://github.com/samiashi/agent-plugins/pull/6) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 24, 2026 · 9:06 AM Dubai</sub><br>
-- ⭐ Starred [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view), [stablyai/orca](https://github.com/stablyai/orca) <sub>· Nov 18–21, 2026 Dubai</sub><br>
+- ⭐ Starred [trycompai/crm](https://github.com/trycompai/crm), [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) <sub>· Nov 21–24, 2026 Dubai</sub><br>
+- 💬 Commented on [PR #6: build(deps-dev): bump @anthropic-ai/claude-code from 2.1.318 to 2.1.323 in the claude-code group](https://github.com/samiashi/agent-plugins/pull/6#issuecomment-7002430940) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 19, 2026 · 11:13 AM Dubai</sub><br>
+- ⭐ Starred [stablyai/orca](https://github.com/stablyai/orca) <sub>· Nov 18, 2026 · 12:01 PM Dubai</sub><br>
 - 💬 Commented on [PR #57: fix: resolve Dependabot alerts for filelock, virtualenv and black](https://github.com/coral-li/llmproxy/pull/57#issuecomment-6948723823) in [coral-li/llmproxy](https://github.com/coral-li/llmproxy) <sub>· Nov 17, 2026 · 4:59 PM Dubai</sub><br>
 - ⭐ Starred [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src), [zizmorcore/zizmor](https://github.com/zizmorcore/zizmor), [github/gh-actions-lock](https://github.com/github/gh-actions-lock) and 1 more <sub>· Nov 10–15, 2026 Dubai</sub><br>
 - 💬 Commented on [issue #1530: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC)](https://github.com/jschneier/django-storages/issues/1530#issuecomment-6773297627) in [jschneier/django-storages](https://github.com/jschneier/django-storages) <sub>· Nov 10, 2026 · 8:44 PM Dubai</sub><br>
@@ -119,6 +120,6 @@ Public activity from the past three months, excluding pull requests and issues (
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: November 27, 2026, 1:33 AM Dubai time
+Last updated: November 30, 2026, 12:32 AM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
