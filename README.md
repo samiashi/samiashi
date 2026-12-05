@@ -106,6 +106,8 @@ Public issues I've opened. Updated automatically.
 Public activity from the past three months, excluding pull requests and issues (both listed above), updated automatically.
 
 <!--RECENT_ACTIVITY:start-->
+- 🔎 Approved [PR #10: build(deps-dev): bump @anthropic-ai/claude-code from 2.1.323 to 2.1.329 in the claude-code group](https://github.com/samiashi/agent-plugins/pull/10) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 5, 2026 · 11:22 AM Dubai</sub><br>
+- 🔎 Approved [PR #9: build(deps): bump astral-sh/setup-uv from 10.3.3 to 10.4.0 in the actions group](https://github.com/samiashi/agent-plugins/pull/9) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 5, 2026 · 11:22 AM Dubai</sub><br>
 - ⭐ Starred [shadcn-ui/ui](https://github.com/shadcn-ui/ui), [trycompai/crm](https://github.com/trycompai/crm), [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) <sub>· Nov 21–29, 2026 Dubai</sub><br>
 - 💬 Commented on [PR #6: build(deps-dev): bump @anthropic-ai/claude-code from 2.1.318 to 2.1.323 in the claude-code group](https://github.com/samiashi/agent-plugins/pull/6#issuecomment-7002430940) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 19, 2026 · 11:13 AM Dubai</sub><br>
 - ⭐ Starred [stablyai/orca](https://github.com/stablyai/orca) <sub>· Nov 18, 2026 · 12:01 PM Dubai</sub><br>
@@ -117,6 +119,6 @@ Public activity from the past three months, excluding pull requests and issues (
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: December 3, 2026, 7:04 PM Dubai time
+Last updated: December 5, 2026, 11:47 AM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
