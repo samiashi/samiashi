@@ -110,23 +110,13 @@ Public activity from the past three months, excluding pull requests and issues (
 - ⬆️ Pushed 1 commit to [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 5, 2026 · 11:25 AM Dubai</sub><br>
 - 🔎 Approved [PR #10: build(deps-dev): bump @anthropic-ai/claude-code from 2.1.323 to 2.1.329 in the claude-code group](https://github.com/samiashi/agent-plugins/pull/10) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 5, 2026 · 11:22 AM Dubai</sub><br>
 - 🔎 Approved [PR #9: build(deps): bump astral-sh/setup-uv from 10.3.3 to 10.4.0 in the actions group](https://github.com/samiashi/agent-plugins/pull/9) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 5, 2026 · 11:22 AM Dubai</sub><br>
-- ⭐ Starred [shadcn-ui/ui](https://github.com/shadcn-ui/ui), [trycompai/crm](https://github.com/trycompai/crm), [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) <sub>· Nov 21–29, 2026 Dubai</sub><br>
-- 💬 Commented on [PR #6: build(deps-dev): bump @anthropic-ai/claude-code from 2.1.318 to 2.1.323 in the claude-code group](https://github.com/samiashi/agent-plugins/pull/6#issuecomment-7002430940) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 19, 2026 · 11:13 AM Dubai</sub><br>
-- ⭐ Starred [stablyai/orca](https://github.com/stablyai/orca) <sub>· Nov 18, 2026 · 12:01 PM Dubai</sub><br>
-- 💬 Commented on [PR #57: fix: resolve Dependabot alerts for filelock, virtualenv and black](https://github.com/coral-li/llmproxy/pull/57#issuecomment-6948723823) in [coral-li/llmproxy](https://github.com/coral-li/llmproxy) <sub>· Nov 17, 2026 · 4:59 PM Dubai</sub><br>
-- ⭐ Starred [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src), [zizmorcore/zizmor](https://github.com/zizmorcore/zizmor), [github/gh-actions-lock](https://github.com/github/gh-actions-lock) and 1 more <sub>· Nov 10–15, 2026 Dubai</sub><br>
+- ⭐ Starred [shadcn-ui/ui](https://github.com/shadcn-ui/ui), [trycompai/crm](https://github.com/trycompai/crm), [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) and 5 more <sub>· Nov 10–29, 2026 Dubai</sub><br>
 - 💬 Commented on [issue #1530: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC)](https://github.com/jschneier/django-storages/issues/1530#issuecomment-6773297627) in [jschneier/django-storages](https://github.com/jschneier/django-storages) <sub>· Nov 10, 2026 · 8:44 PM Dubai</sub><br>
-
-<details>
-<summary>Show 1 more activity item</summary>
-
 - 💬 Commented on [issue #743: [FEATURE] - Automatic detection of worktrees in the repository](https://github.com/alefragnani/vscode-project-manager/issues/743#issuecomment-6773230858) in [alefragnani/vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) <sub>· Nov 10, 2026 · 8:41 PM Dubai</sub><br>
-
-</details>
 <!--RECENT_ACTIVITY:end-->
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: December 9, 2026, 3:34 AM Dubai time
+Last updated: December 10, 2026, 7:02 AM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
