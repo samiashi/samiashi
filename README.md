@@ -111,11 +111,11 @@ Public activity from the past three months, excluding pull requests and issues (
 - ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid), [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) <sub>· Dec 5–8, 2026 Dubai</sub><br>
 - 🔎 Approved [PR #10: build(deps-dev): bump @anthropic-ai/claude-code from 2.1.323 to 2.1.329 in the claude-code group](https://github.com/samiashi/agent-plugins/pull/10) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 5, 2026 · 11:22 AM Dubai</sub><br>
 - 🔎 Approved [PR #9: build(deps): bump astral-sh/setup-uv from 10.3.3 to 10.4.0 in the actions group](https://github.com/samiashi/agent-plugins/pull/9) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 5, 2026 · 11:22 AM Dubai</sub><br>
-- ⭐ Starred [shadcn-ui/ui](https://github.com/shadcn-ui/ui), [trycompai/crm](https://github.com/trycompai/crm), [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) and 4 more <sub>· Nov 12–29, 2026 Dubai</sub><br>
+- ⭐ Starred [shadcn-ui/ui](https://github.com/shadcn-ui/ui), [trycompai/crm](https://github.com/trycompai/crm), [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) and 2 more <sub>· Nov 15–29, 2026 Dubai</sub><br>
 <!--RECENT_ACTIVITY:end-->
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: December 12, 2026, 9:53 AM Dubai time
+Last updated: December 13, 2026, 8:27 AM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
