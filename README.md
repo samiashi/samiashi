@@ -10,8 +10,9 @@ Public pull requests I've opened or merged. Updated automatically.
 - 💪 [PR #2: feat: add React 19 support and modernize build tooling](https://github.com/lyst/hypernova-react/pull/2) in [lyst/hypernova-react](https://github.com/lyst/hypernova-react) <sub>· Aug 25, 2026 · 2:35 PM Dubai</sub><br>
 - 💪 [PR #14: Update Python & Django supported versions + migrate to ruff](https://github.com/djk2/django-admin-shell/pull/14) in [djk2/django-admin-shell](https://github.com/djk2/django-admin-shell) <sub>· May 22, 2025 · 4:29 PM Dubai</sub><br>
 
-**Merged (43)**
+**Merged (44)**
 
+- 🎉 [PR #9: chore: request owner review for all pull requests](https://github.com/samiashi/chrono24-mcp/pull/9) in [samiashi/chrono24-mcp](https://github.com/samiashi/chrono24-mcp) <sub>· Dec 16, 2026 · 6:14 PM Dubai</sub><br>
 - 🎉 [PR #8: Track unresolved evidence across deep-review rounds](https://github.com/samiashi/agent-plugins/pull/8) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 24, 2026 · 2:05 PM Dubai</sub><br>
 - 🎉 [PR #1: Update dependencies, fix Go linting, and lock GitHub Actions](https://github.com/samiashi/llm-tracker/pull/1) in [samiashi/llm-tracker](https://github.com/samiashi/llm-tracker) <sub>· Nov 18, 2026 · 12:25 AM Dubai</sub><br>
 - 🎉 [PR #5: Approve without waiting for CI on protected branches, and ask the intent questions that hold approval (deep-review 1.2.3)](https://github.com/samiashi/agent-plugins/pull/5) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 12, 2026 · 4:57 PM Dubai</sub><br>
@@ -21,11 +22,11 @@ Public pull requests I've opened or merged. Updated automatically.
 - 🎉 [PR #3: Drop Python 3.9 and 3.10, and list contributors in releases (deep-review 1.2.2)](https://github.com/samiashi/agent-plugins/pull/3) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 11, 2026 · 12:46 PM Dubai</sub><br>
 - 🎉 [PR #2: Stop comment-only follow-ups from looping and recognise marker-only reviews (deep-review 1.2.1)](https://github.com/samiashi/agent-plugins/pull/2) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 11, 2026 · 12:11 PM Dubai</sub><br>
 - 🎉 [PR #1: Add AGENTS.md and move every dependency to its latest major behind a 6-day cooldown](https://github.com/samiashi/agent-plugins/pull/1) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 11, 2026 · 11:00 AM Dubai</sub><br>
-- 🎉 [PR #10: Upgrade status-page runtimes and graph tooling](https://github.com/coral-li/coral-statuspage/pull/10) in [coral-li/coral-statuspage](https://github.com/coral-li/coral-statuspage) <sub>· Oct 22, 2026 · 12:07 PM Dubai</sub><br>
 
 <details>
-<summary>Show 33 more merged pull requests</summary>
+<summary>Show 34 more merged pull requests</summary>
 
+- 🎉 [PR #10: Upgrade status-page runtimes and graph tooling](https://github.com/coral-li/coral-statuspage/pull/10) in [coral-li/coral-statuspage](https://github.com/coral-li/coral-statuspage) <sub>· Oct 22, 2026 · 12:07 PM Dubai</sub><br>
 - 🎉 [PR #53: fix: resolve Dependabot alerts and update CI tooling](https://github.com/coral-li/llmproxy/pull/53) in [coral-li/llmproxy](https://github.com/coral-li/llmproxy) <sub>· Oct 22, 2026 · 11:48 AM Dubai</sub><br>
 - 🎉 [PR #985: Fix invalid JSON in Ukrainian localization file (package.nls.uk.json)](https://github.com/alefragnani/vscode-project-manager/pull/985) in [alefragnani/vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) <sub>· Sep 24, 2026 · 4:43 PM Dubai</sub><br>
 - 🎉 [PR #51: [COR-1422] Add per-request usage telemetry to a Redis stream](https://github.com/coral-li/llmproxy/pull/51) in [coral-li/llmproxy](https://github.com/coral-li/llmproxy) <sub>· Sep 23, 2026 · 6:10 PM Dubai</sub><br>
@@ -106,13 +107,14 @@ Public issues I've opened. Updated automatically.
 Public activity from the past three months, excluding pull requests and issues (both listed above), updated automatically.
 
 <!--RECENT_ACTIVITY:start-->
+- 🔎 Approved [PR #8: chore(main): release 0.6.1](https://github.com/samiashi/chrono24-mcp/pull/8) in [samiashi/chrono24-mcp](https://github.com/samiashi/chrono24-mcp) <sub>· Dec 16, 2026 · 6:11 PM Dubai</sub><br>
+- 🔎 Approved [PR #7: fix: preserve seller disclosures in watch descriptions](https://github.com/samiashi/chrono24-mcp/pull/7) in [samiashi/chrono24-mcp](https://github.com/samiashi/chrono24-mcp) <sub>· Dec 16, 2026 · 6:09 PM Dubai</sub><br>
 - ⬆️ Pushed 1 commit to [samiashi/llm-tracker](https://github.com/samiashi/llm-tracker) <sub>· Dec 13, 2026 · 3:29 PM Dubai</sub><br>
-- ⬆️ Pushed 1 commit to [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 10, 2026 · 10:19 AM Dubai</sub><br>
 - ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid), [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox), [shadcn-ui/ui](https://github.com/shadcn-ui/ui) and 3 more <sub>· Nov 18 – Dec 8, 2026 Dubai</sub><br>
 <!--RECENT_ACTIVITY:end-->
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: December 16, 2026, 9:57 AM Dubai time
+Last updated: December 17, 2026, 1:05 AM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
