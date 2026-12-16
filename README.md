@@ -108,12 +108,11 @@ Public activity from the past three months, excluding pull requests and issues (
 <!--RECENT_ACTIVITY:start-->
 - ⬆️ Pushed 1 commit to [samiashi/llm-tracker](https://github.com/samiashi/llm-tracker) <sub>· Dec 13, 2026 · 3:29 PM Dubai</sub><br>
 - ⬆️ Pushed 1 commit to [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 10, 2026 · 10:19 AM Dubai</sub><br>
-- 🔎 Approved [PR #14: build(deps-dev): bump @anthropic-ai/claude-code from 2.1.329 to 2.1.336 in the claude-code group](https://github.com/samiashi/agent-plugins/pull/14) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 10, 2026 · 10:19 AM Dubai</sub><br>
-- ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid), [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox), [shadcn-ui/ui](https://github.com/shadcn-ui/ui) and 4 more <sub>· Nov 15 – Dec 8, 2026 Dubai</sub><br>
+- ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid), [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox), [shadcn-ui/ui](https://github.com/shadcn-ui/ui) and 3 more <sub>· Nov 18 – Dec 8, 2026 Dubai</sub><br>
 <!--RECENT_ACTIVITY:end-->
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: December 15, 2026, 2:05 PM Dubai time
+Last updated: December 16, 2026, 9:57 AM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
