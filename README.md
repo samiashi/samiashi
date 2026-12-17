@@ -107,14 +107,15 @@ Public issues I've opened. Updated automatically.
 Public activity from the past three months, excluding pull requests and issues (both listed above), updated automatically.
 
 <!--RECENT_ACTIVITY:start-->
+- ⬆️ Pushed 2 commits to [samiashi/llm-tracker](https://github.com/samiashi/llm-tracker) <sub>· Dec 16, 2026 · 6:35 PM Dubai</sub><br>
+- ⬆️ Pushed 1 commit to [samiashi/chrono24-mcp](https://github.com/samiashi/chrono24-mcp) <sub>· Dec 16, 2026 · 6:11 PM Dubai</sub><br>
 - 🔎 Approved [PR #8: chore(main): release 0.6.1](https://github.com/samiashi/chrono24-mcp/pull/8) in [samiashi/chrono24-mcp](https://github.com/samiashi/chrono24-mcp) <sub>· Dec 16, 2026 · 6:11 PM Dubai</sub><br>
 - 🔎 Approved [PR #7: fix: preserve seller disclosures in watch descriptions](https://github.com/samiashi/chrono24-mcp/pull/7) in [samiashi/chrono24-mcp](https://github.com/samiashi/chrono24-mcp) <sub>· Dec 16, 2026 · 6:09 PM Dubai</sub><br>
-- ⬆️ Pushed 1 commit to [samiashi/llm-tracker](https://github.com/samiashi/llm-tracker) <sub>· Dec 13, 2026 · 3:29 PM Dubai</sub><br>
 - ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid), [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox), [shadcn-ui/ui](https://github.com/shadcn-ui/ui) and 3 more <sub>· Nov 18 – Dec 8, 2026 Dubai</sub><br>
 <!--RECENT_ACTIVITY:end-->
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: December 17, 2026, 1:05 AM Dubai time
+Last updated: December 17, 2026, 9:53 AM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
