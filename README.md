@@ -3,10 +3,9 @@
 Public pull requests I've opened or merged. Updated automatically.
 
 <!--OPEN_SOURCE_PRS:start-->
-**Open (4)**
+**Open (3)**
 
 - 💪 [PR #986: Display Git worktrees under their repository in the Git view](https://github.com/alefragnani/vscode-project-manager/pull/986) in [alefragnani/vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) <sub>· Sep 24, 2026 · 3:22 PM Dubai</sub><br>
-- 💪 [PR #1570: [azure][s3] Replace deprecated `datetime.utcnow()`](https://github.com/jschneier/django-storages/pull/1570) in [jschneier/django-storages](https://github.com/jschneier/django-storages) <sub>· Sep 23, 2026 · 4:14 PM Dubai</sub><br>
 - 💪 [PR #2: feat: add React 19 support and modernize build tooling](https://github.com/lyst/hypernova-react/pull/2) in [lyst/hypernova-react](https://github.com/lyst/hypernova-react) <sub>· Aug 25, 2026 · 2:35 PM Dubai</sub><br>
 - 💪 [PR #14: Update Python & Django supported versions + migrate to ruff](https://github.com/djk2/django-admin-shell/pull/14) in [djk2/django-admin-shell](https://github.com/djk2/django-admin-shell) <sub>· May 22, 2025 · 4:29 PM Dubai</sub><br>
 
@@ -109,8 +108,6 @@ Public issues I've opened. Updated automatically.
 Public activity from the past three months, excluding pull requests and issues (both listed above), updated automatically.
 
 <!--RECENT_ACTIVITY:start-->
-- ⬆️ Pushed 2 commits to [samiashi/llm-tracker](https://github.com/samiashi/llm-tracker) <sub>· Dec 16, 2026 · 6:35 PM Dubai</sub><br>
-- ⬆️ Pushed 1 commit to [samiashi/chrono24-mcp](https://github.com/samiashi/chrono24-mcp) <sub>· Dec 16, 2026 · 6:11 PM Dubai</sub><br>
 - 🔎 Approved [PR #8: chore(main): release 0.6.1](https://github.com/samiashi/chrono24-mcp/pull/8) in [samiashi/chrono24-mcp](https://github.com/samiashi/chrono24-mcp) <sub>· Dec 16, 2026 · 6:11 PM Dubai</sub><br>
 - 🔎 Approved [PR #7: fix: preserve seller disclosures in watch descriptions](https://github.com/samiashi/chrono24-mcp/pull/7) in [samiashi/chrono24-mcp](https://github.com/samiashi/chrono24-mcp) <sub>· Dec 16, 2026 · 6:09 PM Dubai</sub><br>
 - ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid), [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox), [shadcn-ui/ui](https://github.com/shadcn-ui/ui) <sub>· Nov 29 – Dec 8, 2026 Dubai</sub><br>
@@ -118,6 +115,6 @@ Public activity from the past three months, excluding pull requests and issues (
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: December 24, 2026, 10:45 PM Dubai time
+Last updated: December 25, 2026, 10:01 AM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
