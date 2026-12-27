@@ -3,8 +3,9 @@
 Public pull requests I've opened or merged. Updated automatically.
 
 <!--OPEN_SOURCE_PRS:start-->
-**Open (3)**
+**Open (4)**
 
+- 💪 [PR #6553: perf(language-core): join combined mappings without spare array capacity](https://github.com/vuejs/language-tools/pull/6553) in [vuejs/language-tools](https://github.com/vuejs/language-tools) <sub>· Dec 27, 2026 · 1:34 PM Dubai</sub><br>
 - 💪 [PR #986: Display Git worktrees under their repository in the Git view](https://github.com/alefragnani/vscode-project-manager/pull/986) in [alefragnani/vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) <sub>· Sep 24, 2026 · 3:22 PM Dubai</sub><br>
 - 💪 [PR #2: feat: add React 19 support and modernize build tooling](https://github.com/lyst/hypernova-react/pull/2) in [lyst/hypernova-react](https://github.com/lyst/hypernova-react) <sub>· Aug 25, 2026 · 2:35 PM Dubai</sub><br>
 - 💪 [PR #14: Update Python & Django supported versions + migrate to ruff](https://github.com/djk2/django-admin-shell/pull/14) in [djk2/django-admin-shell](https://github.com/djk2/django-admin-shell) <sub>· May 22, 2025 · 4:29 PM Dubai</sub><br>
@@ -70,8 +71,9 @@ Public pull requests I've opened or merged. Updated automatically.
 Public issues I've opened. Updated automatically.
 
 <!--OPEN_SOURCE_ISSUES:start-->
-**Open (3)**
+**Open (4)**
 
+- 💪 [issue #6552: vue-tsc: combined mappings keep mostly empty offset arrays in memory (about 28% of the mappings' heap)](https://github.com/vuejs/language-tools/issues/6552) in [vuejs/language-tools](https://github.com/vuejs/language-tools) <sub>· Dec 27, 2026 · 1:31 PM Dubai</sub><br>
 - 💪 [issue #319: Pymakr triggers runaway rg searches (100% CPU) on large Python workspace](https://github.com/pycom/pymakr-vsc/issues/319) in [pycom/pymakr-vsc](https://github.com/pycom/pymakr-vsc) <sub>· Feb 5, 2026 · 11:57 AM Dubai</sub><br>
 - 💪 [issue #219: BUG: Bubble chart data labels not rendering in SVG export with download_chart()](https://github.com/highcharts-for-python/highcharts-core/issues/219) in [highcharts-for-python/highcharts-core](https://github.com/highcharts-for-python/highcharts-core) <sub>· Jun 18, 2025 · 5:24 PM Dubai</sub><br>
 - 💪 [issue #53: Unable to extract currency from excel formatted cells](https://github.com/microsoft/markitdown/issues/53) in [microsoft/markitdown](https://github.com/microsoft/markitdown) <sub>· Dec 16, 2024 · 12:08 PM Dubai</sub><br>
@@ -108,12 +110,14 @@ Public issues I've opened. Updated automatically.
 Public activity from the past three months, excluding pull requests and issues (both listed above), updated automatically.
 
 <!--RECENT_ACTIVITY:start-->
+- 🍴 Forked [vuejs/language-tools](https://github.com/vuejs/language-tools) to [samiashi/language-tools](https://github.com/samiashi/language-tools) <sub>· Dec 27, 2026 · 1:34 PM Dubai</sub><br>
+- ⭐ Starred [pingdotgg/t3os](https://github.com/pingdotgg/t3os) <sub>· Dec 27, 2026 · 10:41 AM Dubai</sub><br>
 - ⬆️ Pushed 1 commit to [samiashi/llm-tracker](https://github.com/samiashi/llm-tracker) <sub>· Dec 25, 2026 · 10:34 AM Dubai</sub><br>
 - ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid), [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox), [shadcn-ui/ui](https://github.com/shadcn-ui/ui) <sub>· Nov 29 – Dec 8, 2026 Dubai</sub><br>
 <!--RECENT_ACTIVITY:end-->
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: December 26, 2026, 9:54 AM Dubai time
+Last updated: December 27, 2026, 10:05 PM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
