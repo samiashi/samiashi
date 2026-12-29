@@ -111,13 +111,11 @@ Public activity from the past three months, excluding pull requests and issues (
 
 <!--RECENT_ACTIVITY:start-->
 - 🍴 Forked [vuejs/language-tools](https://github.com/vuejs/language-tools) to [samiashi/language-tools](https://github.com/samiashi/language-tools) <sub>· Dec 27, 2026 · 1:34 PM Dubai</sub><br>
-- ⭐ Starred [pingdotgg/t3os](https://github.com/pingdotgg/t3os) <sub>· Dec 27, 2026 · 10:41 AM Dubai</sub><br>
-- ⬆️ Pushed 1 commit to [samiashi/llm-tracker](https://github.com/samiashi/llm-tracker) <sub>· Dec 25, 2026 · 10:34 AM Dubai</sub><br>
-- ⭐ Starred [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid), [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox), [shadcn-ui/ui](https://github.com/shadcn-ui/ui) <sub>· Nov 29 – Dec 8, 2026 Dubai</sub><br>
+- ⭐ Starred [pingdotgg/t3os](https://github.com/pingdotgg/t3os), [meowingwhitey/bb2droid](https://github.com/meowingwhitey/bb2droid), [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) <sub>· Dec 5–27, 2026 Dubai</sub><br>
 <!--RECENT_ACTIVITY:end-->
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: December 27, 2026, 10:05 PM Dubai time
+Last updated: December 29, 2026, 11:58 PM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
