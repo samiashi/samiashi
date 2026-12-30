@@ -3,15 +3,15 @@
 Public pull requests I've opened or merged. Updated automatically.
 
 <!--OPEN_SOURCE_PRS:start-->
-**Open (4)**
+**Open (3)**
 
-- 💪 [PR #6553: perf(language-core): join combined mappings without spare array capacity](https://github.com/vuejs/language-tools/pull/6553) in [vuejs/language-tools](https://github.com/vuejs/language-tools) <sub>· Dec 27, 2026 · 1:34 PM Dubai</sub><br>
 - 💪 [PR #986: Display Git worktrees under their repository in the Git view](https://github.com/alefragnani/vscode-project-manager/pull/986) in [alefragnani/vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) <sub>· Sep 24, 2026 · 3:22 PM Dubai</sub><br>
 - 💪 [PR #2: feat: add React 19 support and modernize build tooling](https://github.com/lyst/hypernova-react/pull/2) in [lyst/hypernova-react](https://github.com/lyst/hypernova-react) <sub>· Aug 25, 2026 · 2:35 PM Dubai</sub><br>
 - 💪 [PR #14: Update Python & Django supported versions + migrate to ruff](https://github.com/djk2/django-admin-shell/pull/14) in [djk2/django-admin-shell](https://github.com/djk2/django-admin-shell) <sub>· May 22, 2025 · 4:29 PM Dubai</sub><br>
 
-**Merged (46)**
+**Merged (47)**
 
+- 🎉 [PR #6553: perf(language-core): join combined mappings without spare array capacity](https://github.com/vuejs/language-tools/pull/6553) in [vuejs/language-tools](https://github.com/vuejs/language-tools) <sub>· Dec 30, 2026 · 4:33 AM Dubai</sub><br>
 - 🎉 [PR #18: feat(deep-review): load comment-mode rules on demand and tighten agent instructions](https://github.com/samiashi/agent-plugins/pull/18) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 22, 2026 · 10:47 AM Dubai</sub><br>
 - 🎉 [PR #17: fix(deep-review): ask before replacing an edited pre-PR block](https://github.com/samiashi/agent-plugins/pull/17) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Dec 22, 2026 · 10:26 AM Dubai</sub><br>
 - 🎉 [PR #9: chore: request owner review for all pull requests](https://github.com/samiashi/chrono24-mcp/pull/9) in [samiashi/chrono24-mcp](https://github.com/samiashi/chrono24-mcp) <sub>· Dec 16, 2026 · 6:14 PM Dubai</sub><br>
@@ -21,11 +21,11 @@ Public pull requests I've opened or merged. Updated automatically.
 - 🎉 [PR #16: [COR-2911] Lock GitHub Actions with a workflow lockfile and audit workflows with zizmor](https://github.com/coral-li/coral-statuspage/pull/16) in [coral-li/coral-statuspage](https://github.com/coral-li/coral-statuspage) <sub>· Nov 12, 2026 · 1:29 PM Dubai</sub><br>
 - 🎉 [PR #56: [COR-2911] Lock GitHub Actions with a workflow lockfile and audit workflows with zizmor](https://github.com/coral-li/llmproxy/pull/56) in [coral-li/llmproxy](https://github.com/coral-li/llmproxy) <sub>· Nov 12, 2026 · 1:28 PM Dubai</sub><br>
 - 🎉 [PR #15: [COR-2767] Require Node 24.22.3](https://github.com/coral-li/coral-statuspage/pull/15) in [coral-li/coral-statuspage](https://github.com/coral-li/coral-statuspage) <sub>· Nov 12, 2026 · 12:19 PM Dubai</sub><br>
-- 🎉 [PR #3: Drop Python 3.9 and 3.10, and list contributors in releases (deep-review 1.2.2)](https://github.com/samiashi/agent-plugins/pull/3) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 11, 2026 · 12:46 PM Dubai</sub><br>
 
 <details>
-<summary>Show 36 more merged pull requests</summary>
+<summary>Show 37 more merged pull requests</summary>
 
+- 🎉 [PR #3: Drop Python 3.9 and 3.10, and list contributors in releases (deep-review 1.2.2)](https://github.com/samiashi/agent-plugins/pull/3) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 11, 2026 · 12:46 PM Dubai</sub><br>
 - 🎉 [PR #2: Stop comment-only follow-ups from looping and recognise marker-only reviews (deep-review 1.2.1)](https://github.com/samiashi/agent-plugins/pull/2) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 11, 2026 · 12:11 PM Dubai</sub><br>
 - 🎉 [PR #1: Add AGENTS.md and move every dependency to its latest major behind a 6-day cooldown](https://github.com/samiashi/agent-plugins/pull/1) in [samiashi/agent-plugins](https://github.com/samiashi/agent-plugins) <sub>· Nov 11, 2026 · 11:00 AM Dubai</sub><br>
 - 🎉 [PR #10: Upgrade status-page runtimes and graph tooling](https://github.com/coral-li/coral-statuspage/pull/10) in [coral-li/coral-statuspage](https://github.com/coral-li/coral-statuspage) <sub>· Oct 22, 2026 · 12:07 PM Dubai</sub><br>
@@ -71,15 +71,15 @@ Public pull requests I've opened or merged. Updated automatically.
 Public issues I've opened. Updated automatically.
 
 <!--OPEN_SOURCE_ISSUES:start-->
-**Open (4)**
+**Open (3)**
 
-- 💪 [issue #6552: vue-tsc: combined mappings keep mostly empty offset arrays in memory (about 28% of the mappings' heap)](https://github.com/vuejs/language-tools/issues/6552) in [vuejs/language-tools](https://github.com/vuejs/language-tools) <sub>· Dec 27, 2026 · 1:31 PM Dubai</sub><br>
 - 💪 [issue #319: Pymakr triggers runaway rg searches (100% CPU) on large Python workspace](https://github.com/pycom/pymakr-vsc/issues/319) in [pycom/pymakr-vsc](https://github.com/pycom/pymakr-vsc) <sub>· Feb 5, 2026 · 11:57 AM Dubai</sub><br>
 - 💪 [issue #219: BUG: Bubble chart data labels not rendering in SVG export with download_chart()](https://github.com/highcharts-for-python/highcharts-core/issues/219) in [highcharts-for-python/highcharts-core](https://github.com/highcharts-for-python/highcharts-core) <sub>· Jun 18, 2025 · 5:24 PM Dubai</sub><br>
 - 💪 [issue #53: Unable to extract currency from excel formatted cells](https://github.com/microsoft/markitdown/issues/53) in [microsoft/markitdown](https://github.com/microsoft/markitdown) <sub>· Dec 16, 2024 · 12:08 PM Dubai</sub><br>
 
-**Completed (17)**
+**Completed (18)**
 
+- ✅ [issue #6552: vue-tsc: combined mappings keep mostly empty offset arrays in memory (about 28% of the mappings' heap)](https://github.com/vuejs/language-tools/issues/6552) in [vuejs/language-tools](https://github.com/vuejs/language-tools) <sub>· Dec 30, 2026 · 4:33 AM Dubai</sub><br>
 - ✅ [issue #105909: [BUG] Desktop 4.29.0: ccd_pr set_monitor refuses Auto-fix for PRs the session opened with gh pr create, even in its own app-made worktree](https://github.com/anthropics/claude-code/issues/105909) in [anthropics/claude-code](https://github.com/anthropics/claude-code) <sub>· Nov 29, 2026 · 10:22 PM Dubai</sub><br>
 - ✅ [issue #24858: Vue tracing mixin schedules a 2-second timer per component, even with `trackComponents: false`](https://github.com/getsentry/sentry-javascript/issues/24858) in [getsentry/sentry-javascript](https://github.com/getsentry/sentry-javascript) <sub>· Sep 30, 2026 · 2:09 PM Dubai</sub><br>
 - ✅ [issue #34957: Nuxt 4.4.4 dev server fails for ssr:false app: Vite Node IPC socket path not configured](https://github.com/nuxt/nuxt/issues/34957) in [nuxt/nuxt](https://github.com/nuxt/nuxt) <sub>· Jun 14, 2026 · 5:56 AM Dubai</sub><br>
@@ -89,11 +89,11 @@ Public issues I've opened. Updated automatically.
 - ✅ [issue #627: ESLint doesn't detect undefined auto-imported components](https://github.com/nuxt/eslint/issues/627) in [nuxt/eslint](https://github.com/nuxt/eslint) <sub>· Nov 7, 2025 · 1:44 PM Dubai</sub><br>
 - ✅ [issue #5739: vue-tsc doesn't detect undefined auto-imported components](https://github.com/vuejs/language-tools/issues/5739) in [vuejs/language-tools](https://github.com/vuejs/language-tools) <sub>· Nov 7, 2025 · 1:44 PM Dubai</sub><br>
 - ✅ [issue #152: Setting width/height degrades the quality of the PDF on 1080p screens](https://github.com/TaTo30/vue-pdf/issues/152) in [TaTo30/vue-pdf](https://github.com/TaTo30/vue-pdf) <sub>· Jun 29, 2025 · 9:49 AM Dubai</sub><br>
-- ✅ [issue #3931: sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute](https://github.com/pymupdf/PyMuPDF/issues/3931) in [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) <sub>· Oct 9, 2024 · 9:07 PM Dubai</sub><br>
 
 <details>
-<summary>Show 7 more completed issues</summary>
+<summary>Show 8 more completed issues</summary>
 
+- ✅ [issue #3931: sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute](https://github.com/pymupdf/PyMuPDF/issues/3931) in [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) <sub>· Oct 9, 2024 · 9:07 PM Dubai</sub><br>
 - ✅ [issue #142: Fails to load PDF when `pdfjs-dist` version `4.6.82` is installed](https://github.com/TaTo30/vue-pdf/issues/142) in [TaTo30/vue-pdf](https://github.com/TaTo30/vue-pdf) <sub>· Sep 5, 2024 · 6:59 AM Dubai</sub><br>
 - ✅ [issue #18018: Different window.open in an async call behaviour between Webpack 4 & Webpack 5](https://github.com/webpack/webpack/issues/18018) in [webpack/webpack](https://github.com/webpack/webpack) <sub>· Feb 14, 2024 · 8:07 PM Dubai</sub><br>
 - ✅ [issue #1024: [BUG] TypeError: Object(...).getElementsByTagName is not a function](https://github.com/ReactTooltip/react-tooltip/issues/1024) in [ReactTooltip/react-tooltip](https://github.com/ReactTooltip/react-tooltip) <sub>· Jul 3, 2023 · 6:23 PM Dubai</sub><br>
@@ -116,6 +116,6 @@ Public activity from the past three months, excluding pull requests and issues (
 
 <sub>
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: December 29, 2026, 11:58 PM Dubai time
+Last updated: December 30, 2026, 10:30 AM Dubai time
 <!--RECENT_ACTIVITY:last_update_end-->
 </sub>
